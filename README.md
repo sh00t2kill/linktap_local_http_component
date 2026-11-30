@@ -9,11 +9,14 @@ The integration provides local control and monitoring of LinkTap devices, includ
 
 ## Installation
 
-Install the integration through **HACS** and restart Home Assistant if required.
+For **Home Assistant 2026.11 or newer**, install through the built-in **Marketplace**:
 
-Then add it from:
+1. Open **Settings → Marketplace**.
+2. Search for **Linktap Local** and open the repository published by **sh00t2kill** (`sh00t2kill/linktap_local_http_component`).
+3. Select **Install**, review the offered release version, and confirm. Restart Home Assistant if prompted.
+4. If the integration setup does not open automatically, go to **Settings → Devices & services → Add integration → Local HTTP API for LinkTap**.
 
-**Settings → Devices & services → Add integration → Local HTTP API for LinkTap**
+For **Home Assistant versions before 2026.11**, the separate **HACS** integration was used to install this repository. Starting with 2026.11, Marketplace replaces HACS; do not attempt to install HACS separately on newer Home Assistant versions.
 
 Enter the **IPv4 address of the LinkTap gateway**, for example:
 
@@ -33,6 +36,12 @@ gateway-hostname.local
 Since v0.8.4, the config flow now validates and normalises the gateway IPv4 address before saving it.
 
 If you have more than one LinkTap gateway, add the integration once for each gateway.
+
+### Updating an existing installation
+
+Use **Settings → Updates** when a Linktap Local update is offered, or open **Settings → Marketplace → Linktap Local** to manage the official repository and its installed version. Restart Home Assistant after installing an integration update.
+
+**Keep your existing LinkTap integration configuration** under **Settings → Devices & services**. Updating the repository's files does not require deleting or re-adding the integration, and preserves existing entity IDs and settings.
 
 ## What the integration creates
 
