@@ -18,12 +18,6 @@ For **Home Assistant 2026.11 or newer**, install through the built-in **Marketpl
 
 For **Home Assistant versions before 2026.11**, the separate **HACS** integration was used to install this repository. Starting with 2026.11, Marketplace replaces HACS; do not attempt to install HACS separately on newer Home Assistant versions.
 
-### Updating an existing installation
-
-Use **Settings → Updates** when a Linktap Local update is offered, or open **Settings → Marketplace → Linktap Local** to manage the official repository and its installed version. Restart Home Assistant after installing an integration update.
-
-**Keep your existing LinkTap integration configuration** under **Settings → Devices & services**. Updating the repository's files does not require deleting or re-adding the integration, and preserves existing entity IDs and settings.
-
 Enter the **IPv4 address of the LinkTap gateway**, for example:
 
 ```text
@@ -42,6 +36,12 @@ gateway-hostname.local
 Since v0.8.4, the config flow now validates and normalises the gateway IPv4 address before saving it.
 
 If you have more than one LinkTap gateway, add the integration once for each gateway.
+
+### Updating an existing installation
+
+Use **Settings → Updates** when a Linktap Local update is offered, or open **Settings → Marketplace → Linktap Local** to manage the official repository and its installed version. Restart Home Assistant after installing an integration update.
+
+**Keep your existing LinkTap integration configuration** under **Settings → Devices & services**. Updating the repository's files does not require deleting or re-adding the integration, and preserves existing entity IDs and settings.
 
 ## What the integration creates
 
